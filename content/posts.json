@@ -1,5 +1,26 @@
 [
   {
+    "id": "civitas-gobierno-como-infraestructura",
+    "date": "2026-12-12",
+    "category": "Tecnología",
+    "title": "¿Y si el gobierno fuera infraestructura y no una carrera?",
+    "excerpt": "Para gobernar hay que resolver problemas; para llegar al poder hay que ganar popularidad. Un ejercicio de diseño, CIVITAS 2.0, para separar esas dos cosas sin entregarle el poder a nadie, ni siquiera a una IA.",
+    "readMinutes": 4,
+    "paragraphs": [
+      "La democracia resolvió algo enorme: impedir que una persona o un grupo se quede con todo el poder. Pero arrastra una contradicción que cuesta no ver. Para gobernar hay que resolver problemas. Para llegar a gobernar hay que ganar una competencia de popularidad, alianzas y narrativas. No son las mismas habilidades, y una vez arriba el incentivo es quedarse.",
+      "Hice un ejercicio con IA para imaginar otra arquitectura. Le llamamos CIVITAS 2.0, y su idea central es simple: que el gobierno deje de ser una profesión y se convierta en infraestructura pública.",
+      "Arriba de todo habría una constitución digital: derechos y límites que ningún algoritmo puede optimizar. Debajo, cinco piezas que se vigilan entre sí: ciudadanos que detectan problemas, inteligencia pública que diseña alternativas, agentes que ejecutan lo autorizado, auditores independientes y un sistema que mide el impacto real y aprende. Ninguna puede controlar sola a las demás.",
+      "Sin políticos de carrera, las decisiones pasarían por ciudadanos elegidos por sorteo, con expertos de varias posturas, simulaciones de consecuencias y tiempo para deliberar. Los ciudadanos también serían sensores permanentes: si una cita médica tarda tres meses, no hay que esperar a la próxima elección para que alguien lo note.",
+      "Nada de una sola IA gobernando. Serían varios agentes especializados (salud, educación, economía, medio ambiente, justicia) que pueden disentir, y un coordinador que detecta conflictos entre objetivos pero no puede anular derechos. Cada política tendría metas medibles, fecha de revisión y condiciones para seguir o cancelarse.",
+      "La pregunta obvia llegó rápido: ¿y si en el sorteo sale alguien que no sabe nada? Creo que es la crítica más importante, y la respuesta es la parte que más me gusta. No necesitamos ciudadanos extraordinarios; necesitamos un sistema que aguante ciudadanos ordinarios. Que funcione aunque el ciudadano no sepa, el experto se equivoque, la IA alucine o la mayoría decida con el estómago.",
+      "Para eso: nadie decide solo, ninguna mayoría puede violar derechos, nada se aprueba sin análisis independiente y lo reversible se prueba primero en pequeño. Quizá los ciudadanos ni siquiera deberían diseñar las políticas, sino evaluarlas: ¿es justa?, ¿se entiende?, ¿cabe en lo que valoramos?",
+      "La tecnología puede responder cómo conseguir algo, pero no qué deberíamos querer. ¿Más crecimiento o menos desigualdad? ¿Libertad individual o seguridad colectiva? Eso sigue siendo nuestro. Lo que sí se le puede encargar a las máquinas es el análisis, la coordinación y la ejecución.",
+      "No empezamos de cero: vTaiwan, las asambleas ciudadanas por sorteo que documenta la OCDE y la infraestructura digital de Estonia prueban piezas sueltas. Y quedan preguntas abiertas que no quiero esconder: qué pasa si unas pocas empresas controlan los modelos, si alguien mete datos falsos, cómo participa quien no tiene internet, quién responde cuando una decisión automática hace daño.",
+      "Me quedo con tres principios: ninguna persona gobierna sola, ninguna IA tiene soberanía y ninguna institución está exenta de auditoría. Menos poder concentrado, más inteligencia distribuida. Es un ejercicio de diseño, no un programa político, y me interesa más dónde se rompe que dónde convence."
+    ],
+    "reelId": null
+  },
+  {
     "id": "la-tension-no-es-un-veredicto",
     "date": "2026-10-31",
     "category": "Pensamiento",
