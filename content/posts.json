@@ -4,19 +4,19 @@
     "date": "2026-12-12",
     "category": "Tecnología",
     "title": "¿Y si el gobierno fuera infraestructura y no una carrera?",
-    "excerpt": "Para gobernar hay que resolver problemas; para llegar al poder hay que ganar popularidad. Un ejercicio de diseño, CIVITAS 2.0, para separar esas dos cosas sin entregarle el poder a nadie, ni siquiera a una IA.",
+    "excerpt": "Para gobernar hay que resolver problemas; para llegar al poder hay que ganar popularidad. CIVITAS 2.0 es un ejercicio de diseño para separar esas dos cosas sin entregarle el poder a nadie, ni siquiera a una IA.",
     "readMinutes": 4,
     "paragraphs": [
-      "La democracia resolvió algo enorme: impedir que una persona o un grupo se quede con todo el poder. Pero arrastra una contradicción que cuesta no ver. Para gobernar hay que resolver problemas. Para llegar a gobernar hay que ganar una competencia de popularidad, alianzas y narrativas. No son las mismas habilidades, y una vez arriba el incentivo es quedarse.",
-      "Hice un ejercicio con IA para imaginar otra arquitectura. Le llamamos CIVITAS 2.0, y su idea central es simple: que el gobierno deje de ser una profesión y se convierta en infraestructura pública.",
-      "Arriba de todo habría una constitución digital: derechos y límites que ningún algoritmo puede optimizar. Debajo, cinco piezas que se vigilan entre sí: ciudadanos que detectan problemas, inteligencia pública que diseña alternativas, agentes que ejecutan lo autorizado, auditores independientes y un sistema que mide el impacto real y aprende. Ninguna puede controlar sola a las demás.",
-      "Sin políticos de carrera, las decisiones pasarían por ciudadanos elegidos por sorteo, con expertos de varias posturas, simulaciones de consecuencias y tiempo para deliberar. Los ciudadanos también serían sensores permanentes: si una cita médica tarda tres meses, no hay que esperar a la próxima elección para que alguien lo note.",
-      "Nada de una sola IA gobernando. Serían varios agentes especializados (salud, educación, economía, medio ambiente, justicia) que pueden disentir, y un coordinador que detecta conflictos entre objetivos pero no puede anular derechos. Cada política tendría metas medibles, fecha de revisión y condiciones para seguir o cancelarse.",
-      "La pregunta obvia llegó rápido: ¿y si en el sorteo sale alguien que no sabe nada? Creo que es la crítica más importante, y la respuesta es la parte que más me gusta. No necesitamos ciudadanos extraordinarios; necesitamos un sistema que aguante ciudadanos ordinarios. Que funcione aunque el ciudadano no sepa, el experto se equivoque, la IA alucine o la mayoría decida con el estómago.",
-      "Para eso: nadie decide solo, ninguna mayoría puede violar derechos, nada se aprueba sin análisis independiente y lo reversible se prueba primero en pequeño. Quizá los ciudadanos ni siquiera deberían diseñar las políticas, sino evaluarlas: ¿es justa?, ¿se entiende?, ¿cabe en lo que valoramos?",
-      "La tecnología puede responder cómo conseguir algo, pero no qué deberíamos querer. ¿Más crecimiento o menos desigualdad? ¿Libertad individual o seguridad colectiva? Eso sigue siendo nuestro. Lo que sí se le puede encargar a las máquinas es el análisis, la coordinación y la ejecución.",
-      "No empezamos de cero: vTaiwan, las asambleas ciudadanas por sorteo que documenta la OCDE y la infraestructura digital de Estonia prueban piezas sueltas. Y quedan preguntas abiertas que no quiero esconder: qué pasa si unas pocas empresas controlan los modelos, si alguien mete datos falsos, cómo participa quien no tiene internet, quién responde cuando una decisión automática hace daño.",
-      "Me quedo con tres principios: ninguna persona gobierna sola, ninguna IA tiene soberanía y ninguna institución está exenta de auditoría. Menos poder concentrado, más inteligencia distribuida. Es un ejercicio de diseño, no un programa político, y me interesa más dónde se rompe que dónde convence."
+      "La democracia resolvió algo enorme: impedir que una persona o un grupo se quede con todo. Pero arrastra una contradicción que cuesta no ver. Para gobernar hay que resolver problemas; para llegar a gobernar hay que ganar una competencia de popularidad, alianzas, narrativas, fotos con casco y promesas con fecha de caducidad. No son las mismas habilidades, y una vez arriba el incentivo es quedarse.",
+      "Hice un ejercicio con IA para imaginar otra arquitectura. Le llamamos CIVITAS 2.0 y su idea central cabe en una línea: que el gobierno deje de ser una profesión y se vuelva infraestructura pública, como el drenaje, que nadie aplaude y todos notamos cuando falla.",
+      "Arriba de todo, una constitución digital: derechos y límites que ningún algoritmo puede optimizar. Debajo, cinco piezas que se vigilan entre sí: ciudadanos que detectan problemas, inteligencia pública que diseña alternativas, agentes que ejecutan lo autorizado, auditores independientes y un sistema que mide el impacto real y aprende. Ninguna controla sola a las demás (la desconfianza, por fin, convertida en método).",
+      "Sin políticos de carrera, las decisiones pasarían por ciudadanos elegidos por sorteo, con expertos de varias posturas, simulaciones de consecuencias y tiempo para deliberar. Los ciudadanos también serían sensores permanentes: si una cita médica tarda tres meses, no hay que esperar a la próxima elección ni al próximo informe para que alguien lo note.",
+      "Nada de una sola IA en el trono. Serían varios agentes especializados (salud, educación, economía, medio ambiente, justicia) con permiso para disentir, y un coordinador que detecta conflictos entre objetivos pero no puede anular derechos. Cada política tendría metas medibles, fecha de revisión y condiciones para seguir o cancelarse. La Política Pública Eterna, ese género tan nuestro, quedaría sin oficio.",
+      "La pregunta obvia llegó rápido: ¿y si en el sorteo sale alguien que no sabe nada? Es la crítica más seria, y la respuesta es lo que más me gusta. No necesitamos ciudadanos extraordinarios; necesitamos un sistema que aguante ciudadanos ordinarios. Que funcione aunque el ciudadano no sepa, el experto se equivoque, la IA alucine o la mayoría decida con el estómago, que es el órgano deliberativo más consultado del país.",
+      "Para eso: nadie decide solo, ninguna mayoría puede violar derechos, nada se aprueba sin análisis independiente y lo reversible se prueba primero en pequeño. Quizá los ciudadanos ni siquiera deberían diseñar las políticas, sino evaluarlas: ¿es justa?, ¿se entiende?, ¿cabe en lo que valoramos?, ¿la aceptaríamos si nos tocara del lado perdedor?",
+      "La tecnología puede responder cómo conseguir algo, pero no qué deberíamos querer. ¿Más crecimiento o menos desigualdad? ¿Libertad individual o seguridad colectiva? Eso sigue siendo nuestro, y conviene que lo siga siendo. A las máquinas se les puede encargar el análisis, la coordinación y la ejecución; el deseo no se terceriza.",
+      "No empezamos de cero: vTaiwan, las asambleas ciudadanas por sorteo que documenta la OCDE y la infraestructura digital de Estonia prueban piezas sueltas. Y quedan preguntas abiertas que no quiero esconder bajo la alfombra del entusiasmo: qué pasa si unas pocas empresas controlan los modelos, si alguien mete datos falsos, cómo participa quien no tiene internet, quién responde cuando una decisión automática hace daño.",
+      "Me quedo con tres principios: ninguna persona gobierna sola, ninguna IA tiene soberanía y ninguna institución está exenta de auditoría. Menos poder concentrado, más inteligencia distribuida. Es un ejercicio de diseño, no un programa político, y me interesa más dónde se rompe que dónde convence: los planos que nunca se rompen suelen ser los que nadie construyó."
     ],
     "reelId": null
   },
@@ -25,13 +25,13 @@
     "date": "2026-10-31",
     "category": "Pensamiento",
     "title": "La tensión no es un veredicto",
-    "excerpt": "Cuando una idea choca con lo que vemos, la primera reacción puede ser protegerla. También podemos usar esa incomodidad para hacer una pregunta mejor.",
+    "excerpt": "Cuando una idea choca con lo que vemos, el reflejo es salir a defenderla. Queda otra opción, menos heroica: usar la incomodidad para hacer una pregunta mejor.",
     "readMinutes": 2,
     "paragraphs": [
-      "A veces una idea encaja tan bien con nuestra historia que dejamos de notar cuándo la realidad empieza a empujar en otra dirección. Esa fricción incomoda. No prueba, por sí sola, que estemos equivocados; sí merece que miremos con más cuidado.",
-      "Una salida rápida es buscar una explicación que conserve intacta la convicción. La otra es preguntar qué estamos viendo, qué estamos dejando fuera y qué evidencia nos haría revisar la idea.",
-      "La disonancia no tiene que terminar en una sentencia sobre quién tenía razón. Puede convertirse en una pausa: el momento en que una certeza deja de ser automática y vuelve a estar abierta a examen.",
-      "Este espacio nace para quedarse un poco más en esa pausa. No para dudar de todo ni para discutir por deporte, sino para distinguir entre una idea que resistió una pregunta honesta y una que solo evitó escucharla."
+      "Hay ideas que nos quedan tan a la medida que dejamos de verlas: las usamos como se usa un saco heredado, sin preguntarnos si cambió el cuerpo o el saco. Un día la realidad empuja (la realidad siempre empuja, es su único oficio) y la costura truena. A eso le llamamos incomodidad, por no llamarle crisis.",
+      "Ante el crujido hay dos liturgias disponibles. La primera es el Rescate Inmediato de la Convicción: se busca la explicación que deje todo como estaba, se le reza tres veces y se archiva el asunto. La segunda, menos popular y peor pagada, consiste en preguntar qué estamos viendo, qué dejamos fuera a propósito y qué evidencia, si llegara, nos haría revisar la idea sin ceremonia de duelo.",
+      "La disonancia no es un tribunal ni tiene que terminar en sentencia sobre quién tenía razón (esa devoción por el ganador del debate). Puede ser algo más modesto y más raro: una pausa. El instante en que una certeza deja de funcionar en automático y vuelve, con la camisa por fuera, a la sala de examen.",
+      "Este espacio nace para quedarse un rato en esa pausa. No para dudar de todo, que es otra forma de no pensar, ni para discutir por deporte, que es otra forma de no escuchar. Sí para distinguir entre la idea que resistió una pregunta honesta y la que nomás se escondió cuando la vio venir. La primera merece respeto; la segunda, un poco de ternura y una auditoría."
     ],
     "reelId": "01-la-tension"
   },
@@ -40,13 +40,13 @@
     "date": "2026-10-31",
     "category": "Trabajo y tecnología",
     "title": "Automatizar no es desaparecer",
-    "excerpt": "Un sistema puede ejecutar una tarea. El criterio para observarlo, corregirlo y hacerse cargo del resultado sigue siendo una decisión humana.",
+    "excerpt": "Un sistema puede ejecutar la tarea. El criterio para vigilarlo, corregirlo y hacerse cargo del resultado sigue siendo, para bien y para mal, asunto humano.",
     "readMinutes": 2,
     "paragraphs": [
-      "Automatizar una tarea puede liberar tiempo y reducir fricción. Pero que un proceso corra sin intervención constante no significa que se haya quedado sin dueño.",
-      "Cuando algo falla, importan preguntas muy concretas: ¿qué ocurrió?, ¿quién puede corregirlo?, ¿qué señal permite detectarlo y qué registro explica la decisión? Sin esas respuestas, la autonomía se parece demasiado a la invisibilidad.",
-      "Un buen sistema no solo hace cosas. También vuelve legible lo que hizo, deja una salida para corregir el rumbo y señala dónde termina la máquina y empieza la responsabilidad de una persona.",
-      "La pregunta útil no siempre es cuánto podemos automatizar. También es qué decisiones queremos delegar, cuáles necesitan contexto y qué evidencia nos permitirá saber si la delegación está funcionando."
+      "Automatizar tiene su épica: el proceso que corre solo a las tres de la mañana mientras su dueño duerme el sueño de los justos y de los que pagan suscripciones. Libera tiempo, quita fricción, y no es poca cosa. Pero que algo corra sin que nadie lo empuje no quiere decir que se haya quedado huérfano.",
+      "La prueba llega, como llegan todas, el día que algo falla. Entonces importan preguntas sin glamour: ¿qué pasó?, ¿quién puede corregirlo?, ¿qué señal avisó, si es que alguna avisó?, ¿qué registro explica la decisión? Sin respuestas, la célebre Autonomía resulta un sinónimo elegante de invisibilidad, y lo invisible tiene la costumbre de no rendir cuentas.",
+      "Un buen sistema no solo hace cosas. Deja rastro legible de lo que hizo, ofrece una salida para corregir el rumbo y marca, sin letra chiquita, dónde termina la máquina y dónde empieza la responsabilidad de una persona con nombre, horario y teléfono.",
+      "La pregunta útil no es cuánto podemos automatizar (pregunta de catálogo, de feria tecnológica, de presentación con fuegos artificiales). Es qué decisiones queremos delegar, cuáles piden un contexto que ningún flujo trae de fábrica y qué evidencia nos dirá si la delegación funciona. Automatizar no es desaparecer: es mudarse de lugar y dejar la dirección."
     ],
     "reelId": "02-automatizar"
   },
@@ -55,13 +55,13 @@
     "date": "2026-10-31",
     "category": "Ideas",
     "title": "Cambiar de idea es parte del método",
-    "excerpt": "Una convicción puede haber sido razonable con la información de ayer y necesitar otra forma después de conocer algo nuevo.",
+    "excerpt": "Una convicción pudo ser razonable con la información de ayer y necesitar otra forma con la de hoy. Rectificar no es rajarse.",
     "readMinutes": 2,
     "paragraphs": [
-      "Cambiar de opinión suele sentirse como perder terreno. Sin embargo, una idea no se vuelve más propia por conservarla intacta; se vuelve más útil cuando sabemos por qué la sostenemos y qué podría moverla.",
-      "Eso no exige seguir cada novedad ni tratar todas las versiones como igual de sólidas. Exige separar la identidad de una conclusión: puedo haber pensado algo de buena fe y aun así encontrar razones para corregirlo.",
-      "La frase «me equivoqué» no borra el camino que nos llevó hasta allí. Describe que apareció información, una experiencia o una pregunta que antes no estaba sobre la mesa.",
-      "Quizá la medida de una convicción no sea cuán difícil resulta moverla. Quizá sea si puede explicar qué evidencia la sostiene y qué tendría que pasar para volver a examinarla."
+      "Cambiar de opinión se vive como derrota: quien rectifica «se rajó», «se volteó», «ya no es el mismo». Como si una idea se volviera más nuestra por conservarla en formol. Una idea se vuelve útil, más bien, cuando sabemos por qué la sostenemos y qué tendría que pasar para soltarla.",
+      "Eso no obliga a subirse a cada novedad ni a tratar todas las versiones como igual de serias; la veleta tampoco es un método. Obliga a algo más incómodo: separar la identidad de la conclusión. Puedo haber pensado algo de buena fe, con los datos de ayer, y hoy encontrar razones para corregirlo sin pedir perdón por haber existido.",
+      "Decir «me equivoqué» no borra el camino que nos trajo hasta aquí. Lo describe: apareció un dato, una experiencia, una pregunta que antes no estaba sobre la mesa (o estaba, y fingimos no verla, que es la variante más practicada del método científico).",
+      "Quizá la medida de una convicción no sea cuánto cuesta moverla, como si se tratara de un Monumento a la Terquedad. Quizá sea si puede explicar qué evidencia la sostiene y qué tendría que ocurrir para volver a examinarla. Las ideas que no saben decir eso no son firmes: nomás están atoradas."
     ],
     "reelId": "03-cambiar"
   }
